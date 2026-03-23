@@ -1,0 +1,7 @@
+// test local variable
+
+def main() {
+  a: int;
+  a = 42;
+  printInt(a);
+}

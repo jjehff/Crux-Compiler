@@ -1,0 +1,8 @@
+Crux Program has no type errors.
+
+main() {
+  a: int;
+  /*int*/ a = /*int*/ 42;
+  printInt(/*int*/ a);
+}
+

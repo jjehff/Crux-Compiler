@@ -1,0 +1,17 @@
+// test statement with non-void type
+
+def myInt(a: int) -> int {
+  printInt(a);
+  return a;
+}
+
+def myPrint() {
+  myInt(7);
+  myInt(8);
+  myInt(9);
+}
+
+def main() {
+  myPrint();
+}
+  

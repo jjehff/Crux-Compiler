@@ -1,0 +1,8 @@
+Crux Program has no type errors.
+
+addi: int;
+main() {
+  /*int*/ addi = readInt();
+  printInt(/*int*/ addi);
+}
+

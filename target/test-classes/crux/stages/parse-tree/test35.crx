@@ -1,0 +1,32 @@
+// test calling functions
+
+def myPrintZero() {
+  printInt(0);
+}
+
+def myPrintOne(a: int) {
+  printInt(a);
+}
+
+def myPrintTwo(a: int, b: int) {
+  printInt(a);
+  printInt(b);
+}
+
+def myPrintThree(a: int, b: int, c: int) {
+  printInt(a);
+  printInt(b);
+  printInt(c);
+}
+
+def main() {
+  myPrintZero();
+  println();
+  myPrintOne(1);
+  println();
+  myPrintTwo(1,2);
+  println();
+  myPrintThree(1,2,3);
+  println();
+}
+

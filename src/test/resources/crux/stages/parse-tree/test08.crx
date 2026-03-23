@@ -1,0 +1,9 @@
+// test multiple functions
+
+def foo() {
+  printInt(5);
+}
+
+def main() {
+  foo();
+}

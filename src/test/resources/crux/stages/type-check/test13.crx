@@ -1,0 +1,9 @@
+// test returning int
+
+def myInt() -> int {
+  return readInt();
+}
+
+def main() {
+  printInt(myInt());
+}

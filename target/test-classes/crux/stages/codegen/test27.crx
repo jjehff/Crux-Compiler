@@ -1,0 +1,10 @@
+// test recursion
+
+def fib(a: int) -> int {
+  if (a <= 0) { return 1; }
+  return fib(a-1) + fib(a-2);
+}
+
+def main() {
+  printInt(fib(5));
+}

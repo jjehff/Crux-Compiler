@@ -1,0 +1,10 @@
+Crux Program has no type errors.
+
+a: array[3,int];
+b: array[10,int];
+main() {
+  /*int*/ (/*array[10,int]*/ b)[/*int*/ 5] = /*int*/ 2;
+  /*int*/ (/*array[3,int]*/ a)[/*int*/ (/*array[10,int]*/ b)[/*int*/ 5]] = /*int*/ 100;
+  printInt(/*int*/ (/*array[3,int]*/ a)[/*int*/ 2]);
+}
+

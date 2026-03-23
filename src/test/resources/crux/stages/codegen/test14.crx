@@ -1,0 +1,6 @@
+// test global variable with mips instruction name
+addi: int;
+def main() {
+  addi = readInt();
+  printInt(addi);
+}

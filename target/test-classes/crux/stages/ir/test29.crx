@@ -1,0 +1,13 @@
+// test int comparison
+
+def blt(a: int, b: int) -> bool {
+  return a < b;
+}
+
+def main() {
+  printBool(blt(1,2));
+  println();
+  printBool(blt(2,1));
+  println();
+  printBool(blt(1,1));
+}

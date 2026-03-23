@@ -1,0 +1,23 @@
+// test logical and
+def myTrue() -> bool {
+  printInt(1);
+  println();
+  return true;
+}
+
+def myFalse() -> bool {
+  printInt(0);
+  println();
+  return false;
+}
+
+def main() {
+  printBool(myTrue() and myTrue());
+  println();
+  printBool(myFalse() and myTrue());
+  println();
+  printBool(myTrue() and myFalse());
+  println();
+  printBool(myFalse() and myFalse());
+  println();
+}

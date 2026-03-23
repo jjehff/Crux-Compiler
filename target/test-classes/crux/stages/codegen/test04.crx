@@ -1,0 +1,5 @@
+// test add
+
+def main() {
+  printInt(1 + 1);
+}

@@ -1,0 +1,13 @@
+Crux Program has no type errors.
+
+main() {
+  i: int;
+  for /*int*/ i = /*int*/ 0; /*bool*/ (/*int*/ i < /*int*/ 11); /*int*/ i = /*int*/ (/*int*/ i + /*int*/ 1) {
+    if (/*bool*/ (/*int*/ i >= /*int*/ 11)) {
+      break;
+    } else {
+    }
+    printChar(readChar());
+  }
+}
+

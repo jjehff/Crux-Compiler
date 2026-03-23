@@ -1,0 +1,7 @@
+Crux Program has no type errors.
+
+global: int;
+a: array[5,bool];
+main() {
+}
+

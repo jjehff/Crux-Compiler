@@ -1,0 +1,11 @@
+// test print character
+
+def main() {
+  i: int;
+  for i=0; i<11; i=i+1 {
+    if (i>=11) {
+      break;
+    }
+    printChar(readChar());
+  }
+}

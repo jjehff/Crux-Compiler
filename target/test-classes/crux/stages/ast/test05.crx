@@ -1,0 +1,9 @@
+
+// test declaration
+
+global: int;
+a[5]: bool;
+
+def main() {
+
+}

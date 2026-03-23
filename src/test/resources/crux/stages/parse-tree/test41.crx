@@ -1,0 +1,19 @@
+// test nested (boolean) expression
+
+a: int;
+b[1]: int;
+
+
+def foo() -> bool {
+  return false;
+}
+
+
+def main() {
+  a = 0;
+  b[0] = 1;
+  c: bool;
+  if (((((true))))) {
+     c = (1 > (b[0] - a)) or (foo() or (((true))));
+  }
+}

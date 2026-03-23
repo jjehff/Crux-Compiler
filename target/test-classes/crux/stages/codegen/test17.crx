@@ -1,0 +1,19 @@
+// scoped usage
+a: int;
+
+def main() {
+  a = 20;
+  for ;; {
+    if (a > 10) {
+      if (a < 5) {
+      break;
+    }
+      a = a / (0 - 2);
+      continue;
+    }
+    a = a - 4;
+    if(a < 5) {
+      break;
+    }
+  }
+}

@@ -1,0 +1,33 @@
+// bubblesort
+a[14]: int;
+
+def bubblesort() {
+  swapped: bool;
+  for swapped=true; swapped; {
+    swapped = false;
+    i: int;
+    for i=0; i<13; i=i+1 {
+      if (a[i] > a[i+1]) {
+        tmp: int;
+        tmp = a[i];
+        a[i] = a[i+1];
+        a[i+1] = tmp;
+        swapped = true;
+      }
+    }
+  }
+}
+
+def main() {
+  i: int;
+  for i=0; i<14; i=i+1 {
+    a[i] = 14-i;
+  }
+
+  bubblesort();
+
+  for i=0; i<14; i=i+1 {
+    printInt(a[i]);
+    println();
+  }
+}

@@ -1,0 +1,7 @@
+// test global array access
+x[3]: int;
+
+def main() {
+  x[1] = 42;
+  printInt(x[1]);
+}

@@ -1,0 +1,1516 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="crux.CompilerStageTests" time="0.176" tests="50" errors="2" skipped="0" failures="48">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\jeffd\IdeaProjects\cs-142-a-project\target\test-classes;C:\Users\jeffd\IdeaProjects\cs-142-a-project\target\classes;C:\Users\jeffd\.m2\repository\org\antlr\antlr4-runtime\4.7.2\antlr4-runtime-4.7.2.jar;C:\Users\jeffd\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.5.2\junit-jupiter-api-5.5.2.jar;C:\Users\jeffd\.m2\repository\org\apiguardian\apiguardian-api\1.1.0\apiguardian-api-1.1.0.jar;C:\Users\jeffd\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\jeffd\.m2\repository\org\junit\platform\junit-platform-commons\1.5.2\junit-platform-commons-1.5.2.jar;C:\Users\jeffd\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.5.2\junit-jupiter-engine-5.5.2.jar;C:\Users\jeffd\.m2\repository\org\junit\platform\junit-platform-engine\1.5.2\junit-platform-engine-1.5.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Los_Angeles"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Users\jeffd\.jdks\openjdk-25.0.1\bin"/>
+    <property name="sun.java.command" value="C:\Users\jeffd\AppData\Local\Temp\surefire5699222995628737255\surefirebooter4650529451894326550.jar C:\Users\jeffd\AppData\Local\Temp\surefire5699222995628737255 2026-01-24T06-30-09_801-jvmRun1 surefire9595708618423230101tmp surefire_03570555260514161925tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\jeffd\IdeaProjects\cs-142-a-project\target\test-classes;C:\Users\jeffd\IdeaProjects\cs-142-a-project\target\classes;C:\Users\jeffd\.m2\repository\org\antlr\antlr4-runtime\4.7.2\antlr4-runtime-4.7.2.jar;C:\Users\jeffd\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.5.2\junit-jupiter-api-5.5.2.jar;C:\Users\jeffd\.m2\repository\org\apiguardian\apiguardian-api\1.1.0\apiguardian-api-1.1.0.jar;C:\Users\jeffd\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\jeffd\.m2\repository\org\junit\platform\junit-platform-commons\1.5.2\junit-platform-commons-1.5.2.jar;C:\Users\jeffd\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.5.2\junit-jupiter-engine-5.5.2.jar;C:\Users\jeffd\.m2\repository\org\junit\platform\junit-platform-engine\1.5.2\junit-platform-engine-1.5.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\jeffd"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Users\jeffd\.jdks\openjdk-25.0.1"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\jeffd\IdeaProjects\cs-142-a-project"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\jeffd\AppData\Local\Temp\surefire5699222995628737255\surefirebooter4650529451894326550.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.1+8-27"/>
+    <property name="user.name" value="jeffd"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="IBM437"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="maven.ext.class.path" value="C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.1.1\plugins\maven\lib\maven-event-listener.jar"/>
+    <property name="localRepository" value="C:\Users\jeffd\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\jeffd\AppData\Local\Temp\"/>
+    <property name="idea.version" value="2025.3.1.1"/>
+    <property name="java.version" value="25.0.1"/>
+    <property name="user.dir" value="C:\Users\jeffd\IdeaProjects\cs-142-a-project"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="jansi.passthrough" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\jeffd\.jdks\openjdk-25.0.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\jeffd\anaconda3\condabin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Oculus\Support\oculus-runtime;C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\msys64\ucrt64\bin;C:\Users\jeffd\AppData\Local\Programs\Python\Launcher\;C:\Users\jeffd\AppData\Local\Microsoft\WindowsApps;C:\Users\jeffd\AppData\Roaming\npm;C:\Users\jeffd\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\jeffd\AppData\Local\Python\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.0.1+8-27"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="maven.repo.local" value="C:\Users\jeffd\.m2\repository"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.048">
+    <error type="java.util.concurrent.ExecutionException"><![CDATA[java.util.concurrent.ExecutionException: java.lang.NullPointerException: Cannot invoke "crux.ast.SymbolTable$Symbol.getName()" because the return value of "crux.ast.FunctionDefinition.getSymbol()" is null
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:124)
+Caused by: java.lang.NullPointerException: Cannot invoke "crux.ast.SymbolTable$Symbol.getName()" because the return value of "crux.ast.FunctionDefinition.getSymbol()" is null
+]]></error>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.006">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test02.crx differs from expected output. ==> expected: <main() {
+  printInt(42);
+}> but was: <ResolveSymbolError(4)[Could not find printInt.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test03.crx differs from expected output. ==> expected: <main() {
+  printBool(true);
+  printBool(false);
+}> but was: <ResolveSymbolError(5)[Could not find printBool.]
+ResolveSymbolError(6)[Could not find printBool.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test04.crx differs from expected output. ==> expected: <main() {
+  printInt((1 + 1));
+}> but was: <ResolveSymbolError(4)[Could not find printInt.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <error type="java.util.concurrent.ExecutionException"><![CDATA[java.util.concurrent.ExecutionException: java.lang.NullPointerException: Cannot invoke "crux.ast.SymbolTable$Symbol.getName()" because "symbol" is null
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:124)
+Caused by: java.lang.NullPointerException: Cannot invoke "crux.ast.SymbolTable$Symbol.getName()" because "symbol" is null
+]]></error>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test06.crx differs from expected output. ==> expected: <i;
+main() {
+  i = 10;
+  printInt(i);
+}> but was: <ResolveSymbolError(6)[Could not find i.]
+ResolveSymbolError(7)[Could not find printInt.]
+ResolveSymbolError(7)[Could not find i.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test07.crx differs from expected output. ==> expected: <main() {
+  a;
+  a = 42;
+  printInt(a);
+}> but was: <ResolveSymbolError(5)[Could not find a.]
+ResolveSymbolError(6)[Could not find printInt.]
+ResolveSymbolError(6)[Could not find a.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test08.crx differs from expected output. ==> expected: <foo() {
+  printInt(5);
+}
+main() {
+  foo();
+}> but was: <ResolveSymbolError(4)[Could not find printInt.]
+ResolveSymbolError(8)[Could not find foo.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test09.crx differs from expected output. ==> expected: <rec(a) {
+  printInt(a);
+}
+main() {
+  rec(41);
+}> but was: <ResolveSymbolError(4)[Could not find printInt.]
+ResolveSymbolError(4)[Could not find a.]
+ResolveSymbolError(8)[Could not find rec.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test10.crx differs from expected output. ==> expected: <x;
+main() {
+  x[1] = 42;
+  printInt(x[1]);
+}> but was: <ResolveSymbolError(5)[Could not find x.]
+ResolveSymbolError(6)[Could not find printInt.]
+ResolveSymbolError(6)[Could not find x.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test11.crx differs from expected output. ==> expected: <main() {
+  printInt(7);
+  printBool(true);
+  println();
+  readInt();
+}> but was: <ResolveSymbolError(4)[Could not find printInt.]
+ResolveSymbolError(5)[Could not find printBool.]
+ResolveSymbolError(6)[Could not find println.]
+ResolveSymbolError(7)[Could not find readInt.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test12.crx differs from expected output. ==> expected: <main() {
+  if (true) {
+    printInt(1);
+  } else {
+  }
+  printInt((0 - 1));
+}> but was: <ResolveSymbolError(5)[Could not find printInt.]
+ResolveSymbolError(7)[Could not find printInt.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test13.crx differs from expected output. ==> expected: <myInt() {
+  return readInt();
+}
+main() {
+  printInt(myInt());
+}> but was: <ResolveSymbolError(4)[Could not find readInt.]
+ResolveSymbolError(8)[Could not find printInt.]
+ResolveSymbolError(8)[Could not find myInt.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test14.crx differs from expected output. ==> expected: <addi;
+main() {
+  addi = readInt();
+  printInt(addi);
+}> but was: <ResolveSymbolError(4)[Could not find addi.]
+ResolveSymbolError(4)[Could not find readInt.]
+ResolveSymbolError(5)[Could not find printInt.]
+ResolveSymbolError(5)[Could not find addi.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test15.crx differs from expected output. ==> expected: <main() {
+  if (false) {
+    printInt(1);
+  } else {
+  }
+  printInt((0 - 1));
+}> but was: <ResolveSymbolError(5)[Could not find printInt.]
+ResolveSymbolError(7)[Could not find printInt.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test16.crx differs from expected output. ==> expected: <a;
+main() {
+  a = 1;
+  a;
+  a = 2;
+  printInt(a);
+}> but was: <ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(9)[Could not find a.]
+ResolveSymbolError(10)[Could not find printInt.]
+ResolveSymbolError(10)[Could not find a.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.003">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test17.crx differs from expected output. ==> expected: <a;
+main() {
+  a = 20;
+  for ; ;  {
+    if ((a > 10)) {
+      if ((a < 5)) {
+        break;
+      } else {
+      }
+      a = (a / (0 - 2));
+      continue;
+    } else {
+    }
+    a = (a - 4);
+    if ((a < 5)) {
+      break;
+    } else {
+    }
+  }
+}> but was: <ResolveSymbolError(5)[Could not find a.]
+ResolveSymbolError(7)[Could not find a.]
+ResolveSymbolError(8)[Could not find a.]
+ResolveSymbolError(11)[Could not find a.]
+ResolveSymbolError(11)[Could not find a.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(15)[Could not find a.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test18.crx differs from expected output. ==> expected: <main() {
+  a;
+  for a = 0; (a < 3); a = (a + 1) {
+    printInt(a);
+    println();
+  }
+}> but was: <ResolveSymbolError(5)[Could not find a.]
+ResolveSymbolError(5)[Could not find a.]
+ResolveSymbolError(5)[Could not find a.]
+ResolveSymbolError(5)[Could not find a.]
+ResolveSymbolError(6)[Could not find printInt.]
+ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(7)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test19.crx differs from expected output. ==> expected: <rec(a) {
+  if ((a > 0)) {
+    rec((a - 1));
+  } else {
+  }
+  printInt(a);
+  println();
+}
+main() {
+  rec(5);
+}> but was: <ResolveSymbolError(4)[Could not find a.]
+ResolveSymbolError(5)[Could not find rec.]
+ResolveSymbolError(5)[Could not find a.]
+ResolveSymbolError(7)[Could not find printInt.]
+ResolveSymbolError(7)[Could not find a.]
+ResolveSymbolError(8)[Could not find println.]
+ResolveSymbolError(12)[Could not find rec.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test20.crx differs from expected output. ==> expected: <main() {
+  five;
+  sum;
+  five = (100 - 600);
+  sum = (five / 100);
+  printInt(sum);
+  println();
+}> but was: <ResolveSymbolError(8)[Could not find five.]
+ResolveSymbolError(9)[Could not find sum.]
+ResolveSymbolError(9)[Could not find five.]
+ResolveSymbolError(10)[Could not find printInt.]
+ResolveSymbolError(10)[Could not find sum.]
+ResolveSymbolError(11)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test21.crx differs from expected output. ==> expected: <main() {
+  printChar(72);
+  printChar(101);
+  printChar(108);
+  printChar(108);
+  printChar(111);
+  println();
+}> but was: <ResolveSymbolError(4)[Could not find printChar.]
+ResolveSymbolError(5)[Could not find printChar.]
+ResolveSymbolError(6)[Could not find printChar.]
+ResolveSymbolError(7)[Could not find printChar.]
+ResolveSymbolError(8)[Could not find printChar.]
+ResolveSymbolError(9)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test22.crx differs from expected output. ==> expected: <a;
+b;
+main() {
+  b[5] = 2;
+  a[(1 + 1)] = 100;
+  printInt(a[2]);
+}> but was: <ResolveSymbolError(8)[Could not find b.]
+ResolveSymbolError(9)[Could not find a.]
+ResolveSymbolError(11)[Could not find printInt.]
+ResolveSymbolError(11)[Could not find a.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test23.crx differs from expected output. ==> expected: <a;
+b;
+c;
+main() {
+  a = 0;
+  b = false;
+  c[0] = 0;
+}> but was: <ResolveSymbolError(8)[Could not find a.]
+ResolveSymbolError(9)[Could not find b.]
+ResolveSymbolError(10)[Could not find c.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test24.crx differs from expected output. ==> expected: <a;
+b;
+main() {
+  b[5] = 2;
+  a[b[5]] = 100;
+  printInt(a[2]);
+}> but was: <ResolveSymbolError(8)[Could not find b.]
+ResolveSymbolError(9)[Could not find a.]
+ResolveSymbolError(9)[Could not find b.]
+ResolveSymbolError(11)[Could not find printInt.]
+ResolveSymbolError(11)[Could not find a.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test25.crx differs from expected output. ==> expected: <main() {
+  if (false) {
+    printInt(1);
+  } else {
+    printInt(0);
+  }
+  printInt((0 - 1));
+}> but was: <ResolveSymbolError(5)[Could not find printInt.]
+ResolveSymbolError(7)[Could not find printInt.]
+ResolveSymbolError(9)[Could not find printInt.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test26.crx differs from expected output. ==> expected: <a;
+main() {
+  for a = 9; (a > 0); a = (a - 1) {
+    printInt(a);
+    println();
+  }
+  printInt((0 - 5));
+  printInt(a);
+}> but was: <ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(7)[Could not find printInt.]
+ResolveSymbolError(7)[Could not find a.]
+ResolveSymbolError(8)[Could not find println.]
+ResolveSymbolError(10)[Could not find printInt.]
+ResolveSymbolError(11)[Could not find printInt.]
+ResolveSymbolError(11)[Could not find a.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test27.crx differs from expected output. ==> expected: <fib(a) {
+  if ((a <= 0)) {
+    return 1;
+  } else {
+  }
+  return (fib((a - 1)) + fib((a - 2)));
+}
+main() {
+  printInt(fib(5));
+}> but was: <ResolveSymbolError(4)[Could not find a.]
+ResolveSymbolError(5)[Could not find fib.]
+ResolveSymbolError(5)[Could not find a.]
+ResolveSymbolError(5)[Could not find fib.]
+ResolveSymbolError(5)[Could not find a.]
+ResolveSymbolError(9)[Could not find printInt.]
+ResolveSymbolError(9)[Could not find fib.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test28.crx differs from expected output. ==> expected: <myInt(a) {
+  printInt(a);
+  return a;
+}
+myPrint() {
+  myInt(7);
+  myInt(8);
+  myInt(9);
+}
+main() {
+  myPrint();
+}> but was: <ResolveSymbolError(4)[Could not find printInt.]
+ResolveSymbolError(4)[Could not find a.]
+ResolveSymbolError(5)[Could not find a.]
+ResolveSymbolError(9)[Could not find myInt.]
+ResolveSymbolError(10)[Could not find myInt.]
+ResolveSymbolError(11)[Could not find myInt.]
+ResolveSymbolError(15)[Could not find myPrint.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test29.crx differs from expected output. ==> expected: <blt(a, b) {
+  return (a < b);
+}
+main() {
+  printBool(blt(1, 2));
+  println();
+  printBool(blt(2, 1));
+  println();
+  printBool(blt(1, 1));
+}> but was: <ResolveSymbolError(4)[Could not find a.]
+ResolveSymbolError(4)[Could not find b.]
+ResolveSymbolError(8)[Could not find printBool.]
+ResolveSymbolError(8)[Could not find blt.]
+ResolveSymbolError(9)[Could not find println.]
+ResolveSymbolError(10)[Could not find printBool.]
+ResolveSymbolError(10)[Could not find blt.]
+ResolveSymbolError(11)[Could not find println.]
+ResolveSymbolError(12)[Could not find printBool.]
+ResolveSymbolError(12)[Could not find blt.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test30.crx differs from expected output. ==> expected: <canary_begin;
+x;
+canary_end;
+main() {
+  canary_begin = 0;
+  canary_end = 0;
+  x[0] = 222;
+  x[1] = 333;
+  x[2] = 444;
+  printInt(canary_begin);
+  printInt(x[0]);
+  printInt(x[1]);
+  printInt(x[2]);
+  printInt(canary_end);
+}> but was: <ResolveSymbolError(7)[Could not find canary_begin.]
+ResolveSymbolError(8)[Could not find canary_end.]
+ResolveSymbolError(9)[Could not find x.]
+ResolveSymbolError(10)[Could not find x.]
+ResolveSymbolError(11)[Could not find x.]
+ResolveSymbolError(12)[Could not find printInt.]
+ResolveSymbolError(12)[Could not find canary_begin.]
+ResolveSymbolError(13)[Could not find printInt.]
+ResolveSymbolError(13)[Could not find x.]
+ResolveSymbolError(14)[Could not find printInt.]
+ResolveSymbolError(14)[Could not find x.]
+ResolveSymbolError(15)[Could not find printInt.]
+ResolveSymbolError(15)[Could not find x.]
+ResolveSymbolError(16)[Could not find printInt.]
+ResolveSymbolError(16)[Could not find canary_end.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test31.crx differs from expected output. ==> expected: <a;
+shadowWithParam(a) {
+  a = 7;
+  printInt(a);
+  println();
+}
+shadowWithLocal() {
+  a;
+  a = 9;
+  printInt(a);
+  println();
+}
+main() {
+  a = 5;
+  printInt(a);
+  println();
+  shadowWithParam(8);
+  printInt(a);
+  println();
+  shadowWithLocal();
+  printInt(a);
+  println();
+}> but was: <ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(7)[Could not find printInt.]
+ResolveSymbolError(7)[Could not find a.]
+ResolveSymbolError(8)[Could not find println.]
+ResolveSymbolError(13)[Could not find a.]
+ResolveSymbolError(14)[Could not find printInt.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(15)[Could not find println.]
+ResolveSymbolError(19)[Could not find a.]
+ResolveSymbolError(20)[Could not find printInt.]
+ResolveSymbolError(20)[Could not find a.]
+ResolveSymbolError(21)[Could not find println.]
+ResolveSymbolError(23)[Could not find shadowWithParam.]
+ResolveSymbolError(24)[Could not find printInt.]
+ResolveSymbolError(24)[Could not find a.]
+ResolveSymbolError(25)[Could not find println.]
+ResolveSymbolError(27)[Could not find shadowWithLocal.]
+ResolveSymbolError(28)[Could not find printInt.]
+ResolveSymbolError(28)[Could not find a.]
+ResolveSymbolError(29)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test32.crx differs from expected output. ==> expected: <myTrue() {
+  printInt(1);
+  println();
+  return true;
+}
+myFalse() {
+  printInt(0);
+  println();
+  return false;
+}
+main() {
+  printBool((myTrue() || myTrue()));
+  println();
+  printBool((myFalse() || myTrue()));
+  println();
+  printBool((myTrue() || myFalse()));
+  println();
+  printBool((myFalse() || myFalse()));
+  println();
+}> but was: <ResolveSymbolError(3)[Could not find printInt.]
+ResolveSymbolError(4)[Could not find println.]
+ResolveSymbolError(9)[Could not find printInt.]
+ResolveSymbolError(10)[Could not find println.]
+ResolveSymbolError(15)[Could not find printBool.]
+ResolveSymbolError(15)[Could not find myTrue.]
+ResolveSymbolError(15)[Could not find myTrue.]
+ResolveSymbolError(16)[Could not find println.]
+ResolveSymbolError(17)[Could not find printBool.]
+ResolveSymbolError(17)[Could not find myFalse.]
+ResolveSymbolError(17)[Could not find myTrue.]
+ResolveSymbolError(18)[Could not find println.]
+ResolveSymbolError(19)[Could not find printBool.]
+ResolveSymbolError(19)[Could not find myTrue.]
+ResolveSymbolError(19)[Could not find myFalse.]
+ResolveSymbolError(20)[Could not find println.]
+ResolveSymbolError(21)[Could not find printBool.]
+ResolveSymbolError(21)[Could not find myFalse.]
+ResolveSymbolError(21)[Could not find myFalse.]
+ResolveSymbolError(22)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test33.crx differs from expected output. ==> expected: <myTrue() {
+  printInt(1);
+  println();
+  return true;
+}
+myFalse() {
+  printInt(0);
+  println();
+  return false;
+}
+main() {
+  printBool((myTrue() && myTrue()));
+  println();
+  printBool((myFalse() && myTrue()));
+  println();
+  printBool((myTrue() && myFalse()));
+  println();
+  printBool((myFalse() && myFalse()));
+  println();
+}> but was: <ResolveSymbolError(3)[Could not find printInt.]
+ResolveSymbolError(4)[Could not find println.]
+ResolveSymbolError(9)[Could not find printInt.]
+ResolveSymbolError(10)[Could not find println.]
+ResolveSymbolError(15)[Could not find printBool.]
+ResolveSymbolError(15)[Could not find myTrue.]
+ResolveSymbolError(15)[Could not find myTrue.]
+ResolveSymbolError(16)[Could not find println.]
+ResolveSymbolError(17)[Could not find printBool.]
+ResolveSymbolError(17)[Could not find myFalse.]
+ResolveSymbolError(17)[Could not find myTrue.]
+ResolveSymbolError(18)[Could not find println.]
+ResolveSymbolError(19)[Could not find printBool.]
+ResolveSymbolError(19)[Could not find myTrue.]
+ResolveSymbolError(19)[Could not find myFalse.]
+ResolveSymbolError(20)[Could not find println.]
+ResolveSymbolError(21)[Could not find printBool.]
+ResolveSymbolError(21)[Could not find myFalse.]
+ResolveSymbolError(21)[Could not find myFalse.]
+ResolveSymbolError(22)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test34.crx differs from expected output. ==> expected: <main() {
+  printInt(((3 * 5) + 7));
+  println();
+  printInt((3 + (5 * 7)));
+  println();
+  printInt(((3 + 5) - 7));
+  println();
+  printInt(((3 - 5) + 7));
+  println();
+  printInt(((3 / 5) + 7));
+  println();
+  printInt(((3 / 5) * 7));
+  println();
+  printInt((3 + (5 / 7)));
+  println();
+  printInt(((3 + 5) * 7));
+  println();
+  printInt(((3 - 5) + 7));
+  println();
+  printInt(((2 * 3) + (10 / 2)));
+  println();
+  printInt(((5 - 3) + 2));
+  println();
+}> but was: <ResolveSymbolError(4)[Could not find printInt.]
+ResolveSymbolError(5)[Could not find println.]
+ResolveSymbolError(6)[Could not find printInt.]
+ResolveSymbolError(7)[Could not find println.]
+ResolveSymbolError(8)[Could not find printInt.]
+ResolveSymbolError(9)[Could not find println.]
+ResolveSymbolError(10)[Could not find printInt.]
+ResolveSymbolError(11)[Could not find println.]
+ResolveSymbolError(12)[Could not find printInt.]
+ResolveSymbolError(13)[Could not find println.]
+ResolveSymbolError(14)[Could not find printInt.]
+ResolveSymbolError(15)[Could not find println.]
+ResolveSymbolError(16)[Could not find printInt.]
+ResolveSymbolError(17)[Could not find println.]
+ResolveSymbolError(18)[Could not find printInt.]
+ResolveSymbolError(19)[Could not find println.]
+ResolveSymbolError(20)[Could not find printInt.]
+ResolveSymbolError(21)[Could not find println.]
+ResolveSymbolError(22)[Could not find printInt.]
+ResolveSymbolError(23)[Could not find println.]
+ResolveSymbolError(24)[Could not find printInt.]
+ResolveSymbolError(25)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test35.crx differs from expected output. ==> expected: <myPrintZero() {
+  printInt(0);
+}
+myPrintOne(a) {
+  printInt(a);
+}
+myPrintTwo(a, b) {
+  printInt(a);
+  printInt(b);
+}
+myPrintThree(a, b, c) {
+  printInt(a);
+  printInt(b);
+  printInt(c);
+}
+main() {
+  myPrintZero();
+  println();
+  myPrintOne(1);
+  println();
+  myPrintTwo(1, 2);
+  println();
+  myPrintThree(1, 2, 3);
+  println();
+}> but was: <ResolveSymbolError(4)[Could not find printInt.]
+ResolveSymbolError(8)[Could not find printInt.]
+ResolveSymbolError(8)[Could not find a.]
+ResolveSymbolError(12)[Could not find printInt.]
+ResolveSymbolError(12)[Could not find a.]
+ResolveSymbolError(13)[Could not find printInt.]
+ResolveSymbolError(13)[Could not find b.]
+ResolveSymbolError(17)[Could not find printInt.]
+ResolveSymbolError(17)[Could not find a.]
+ResolveSymbolError(18)[Could not find printInt.]
+ResolveSymbolError(18)[Could not find b.]
+ResolveSymbolError(19)[Could not find printInt.]
+ResolveSymbolError(19)[Could not find c.]
+ResolveSymbolError(23)[Could not find myPrintZero.]
+ResolveSymbolError(24)[Could not find println.]
+ResolveSymbolError(25)[Could not find myPrintOne.]
+ResolveSymbolError(26)[Could not find println.]
+ResolveSymbolError(27)[Could not find myPrintTwo.]
+ResolveSymbolError(28)[Could not find println.]
+ResolveSymbolError(29)[Could not find myPrintThree.]
+ResolveSymbolError(30)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test36.crx differs from expected output. ==> expected: <main() {
+  i;
+  for i = 0; (i < 11); i = (i + 1) {
+    if ((i >= 11)) {
+      break;
+    } else {
+    }
+    printChar(readChar());
+  }
+}> but was: <ResolveSymbolError(5)[Could not find i.]
+ResolveSymbolError(5)[Could not find i.]
+ResolveSymbolError(5)[Could not find i.]
+ResolveSymbolError(5)[Could not find i.]
+ResolveSymbolError(6)[Could not find i.]
+ResolveSymbolError(9)[Could not find printChar.]
+ResolveSymbolError(9)[Could not find readChar.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test37.crx differs from expected output. ==> expected: <x;
+y;
+main() {
+  x[0] = 0;
+  x[1] = 1;
+  x[2] = 2;
+  x[3] = 3;
+  y[0] = 0;
+  y[1] = 1;
+  y[2] = 2;
+  y[3] = 3;
+  y[4] = 4;
+  x[y[2]] = x[y[1]];
+  printInt(x[2]);
+}> but was: <ResolveSymbolError(7)[Could not find x.]
+ResolveSymbolError(8)[Could not find x.]
+ResolveSymbolError(9)[Could not find x.]
+ResolveSymbolError(10)[Could not find x.]
+ResolveSymbolError(11)[Could not find y.]
+ResolveSymbolError(12)[Could not find y.]
+ResolveSymbolError(13)[Could not find y.]
+ResolveSymbolError(14)[Could not find y.]
+ResolveSymbolError(15)[Could not find y.]
+ResolveSymbolError(16)[Could not find x.]
+ResolveSymbolError(16)[Could not find y.]
+ResolveSymbolError(16)[Could not find x.]
+ResolveSymbolError(16)[Could not find y.]
+ResolveSymbolError(17)[Could not find printInt.]
+ResolveSymbolError(17)[Could not find x.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test38.crx differs from expected output. ==> expected: <main() {
+  printBool(((3 < 5) && (4 > 2)));
+  println();
+  printBool((((3 < 5) && (2 < 1)) || (1 < 2)));
+  println();
+  printBool((((1 + 2) < 4) && (2 > 1)));
+  println();
+  printBool(((false && false) || false));
+  println();
+  printBool(((false && false) || true));
+  println();
+  printBool(((false && true) || false));
+  println();
+  printBool(((false && true) || true));
+  println();
+  printBool(((true && false) || false));
+  println();
+  printBool(((true && false) || true));
+  println();
+  printBool(((true && true) || false));
+  println();
+  printBool(((true && true) || true));
+  println();
+  printBool((false || (false && false)));
+  println();
+  printBool((false || (false && true)));
+  println();
+  printBool((false || (true && false)));
+  println();
+  printBool((false || (true && true)));
+  println();
+  printBool((true || (false && false)));
+  println();
+  printBool((true || (false && true)));
+  println();
+  printBool((true || (true && false)));
+  println();
+  printBool((true || (true && true)));
+  println();
+}> but was: <ResolveSymbolError(4)[Could not find printBool.]
+ResolveSymbolError(5)[Could not find println.]
+ResolveSymbolError(6)[Could not find printBool.]
+ResolveSymbolError(7)[Could not find println.]
+ResolveSymbolError(8)[Could not find printBool.]
+ResolveSymbolError(9)[Could not find println.]
+ResolveSymbolError(10)[Could not find printBool.]
+ResolveSymbolError(11)[Could not find println.]
+ResolveSymbolError(12)[Could not find printBool.]
+ResolveSymbolError(13)[Could not find println.]
+ResolveSymbolError(14)[Could not find printBool.]
+ResolveSymbolError(15)[Could not find println.]
+ResolveSymbolError(16)[Could not find printBool.]
+ResolveSymbolError(17)[Could not find println.]
+ResolveSymbolError(18)[Could not find printBool.]
+ResolveSymbolError(19)[Could not find println.]
+ResolveSymbolError(20)[Could not find printBool.]
+ResolveSymbolError(21)[Could not find println.]
+ResolveSymbolError(22)[Could not find printBool.]
+ResolveSymbolError(23)[Could not find println.]
+ResolveSymbolError(24)[Could not find printBool.]
+ResolveSymbolError(25)[Could not find println.]
+ResolveSymbolError(26)[Could not find printBool.]
+ResolveSymbolError(27)[Could not find println.]
+ResolveSymbolError(28)[Could not find printBool.]
+ResolveSymbolError(29)[Could not find println.]
+ResolveSymbolError(30)[Could not find printBool.]
+ResolveSymbolError(31)[Could not find println.]
+ResolveSymbolError(32)[Could not find printBool.]
+ResolveSymbolError(33)[Could not find println.]
+ResolveSymbolError(34)[Could not find printBool.]
+ResolveSymbolError(35)[Could not find println.]
+ResolveSymbolError(36)[Could not find printBool.]
+ResolveSymbolError(37)[Could not find println.]
+ResolveSymbolError(38)[Could not find printBool.]
+ResolveSymbolError(39)[Could not find println.]
+ResolveSymbolError(40)[Could not find printBool.]
+ResolveSymbolError(41)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test39.crx differs from expected output. ==> expected: <test(a, b) {
+  printInt((a + b));
+  println();
+  printInt((a - b));
+  println();
+  printInt((a * b));
+  println();
+  if ((b != 0)) {
+    printInt((a / b));
+    println();
+  } else {
+    println();
+  }
+}
+main() {
+  i;
+  j;
+  for i = 0; (i <= 10); i = (i + 1) {
+    for j = 0; (j <= 10); j = (j + 1) {
+      test(i, j);
+    }
+  }
+}> but was: <ResolveSymbolError(4)[Could not find printInt.]
+ResolveSymbolError(4)[Could not find a.]
+ResolveSymbolError(4)[Could not find b.]
+ResolveSymbolError(5)[Could not find println.]
+ResolveSymbolError(6)[Could not find printInt.]
+ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(6)[Could not find b.]
+ResolveSymbolError(7)[Could not find println.]
+ResolveSymbolError(8)[Could not find printInt.]
+ResolveSymbolError(8)[Could not find a.]
+ResolveSymbolError(8)[Could not find b.]
+ResolveSymbolError(9)[Could not find println.]
+ResolveSymbolError(10)[Could not find b.]
+ResolveSymbolError(11)[Could not find printInt.]
+ResolveSymbolError(11)[Could not find a.]
+ResolveSymbolError(11)[Could not find b.]
+ResolveSymbolError(12)[Could not find println.]
+ResolveSymbolError(14)[Could not find println.]
+ResolveSymbolError(21)[Could not find i.]
+ResolveSymbolError(21)[Could not find i.]
+ResolveSymbolError(21)[Could not find i.]
+ResolveSymbolError(21)[Could not find i.]
+ResolveSymbolError(22)[Could not find j.]
+ResolveSymbolError(22)[Could not find j.]
+ResolveSymbolError(22)[Could not find j.]
+ResolveSymbolError(22)[Could not find j.]
+ResolveSymbolError(23)[Could not find test.]
+ResolveSymbolError(23)[Could not find i.]
+ResolveSymbolError(23)[Could not find j.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test40.crx differs from expected output. ==> expected: <test(a, b) {
+  printBool((a >= b));
+  println();
+  printBool((a <= b));
+  println();
+  printBool((a != b));
+  println();
+  printBool((a == b));
+  println();
+  printBool((a < b));
+  println();
+  printBool((a > b));
+  println();
+}
+main() {
+  i;
+  j;
+  for i = 0; (i < 5); i = (i + 1) {
+    for j = 0; (j < 5); j = (j + 1) {
+      test(i, j);
+    }
+  }
+}> but was: <ResolveSymbolError(4)[Could not find printBool.]
+ResolveSymbolError(4)[Could not find a.]
+ResolveSymbolError(4)[Could not find b.]
+ResolveSymbolError(5)[Could not find println.]
+ResolveSymbolError(6)[Could not find printBool.]
+ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(6)[Could not find b.]
+ResolveSymbolError(7)[Could not find println.]
+ResolveSymbolError(8)[Could not find printBool.]
+ResolveSymbolError(8)[Could not find a.]
+ResolveSymbolError(8)[Could not find b.]
+ResolveSymbolError(9)[Could not find println.]
+ResolveSymbolError(10)[Could not find printBool.]
+ResolveSymbolError(10)[Could not find a.]
+ResolveSymbolError(10)[Could not find b.]
+ResolveSymbolError(11)[Could not find println.]
+ResolveSymbolError(12)[Could not find printBool.]
+ResolveSymbolError(12)[Could not find a.]
+ResolveSymbolError(12)[Could not find b.]
+ResolveSymbolError(13)[Could not find println.]
+ResolveSymbolError(14)[Could not find printBool.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(14)[Could not find b.]
+ResolveSymbolError(15)[Could not find println.]
+ResolveSymbolError(21)[Could not find i.]
+ResolveSymbolError(21)[Could not find i.]
+ResolveSymbolError(21)[Could not find i.]
+ResolveSymbolError(21)[Could not find i.]
+ResolveSymbolError(22)[Could not find j.]
+ResolveSymbolError(22)[Could not find j.]
+ResolveSymbolError(22)[Could not find j.]
+ResolveSymbolError(22)[Could not find j.]
+ResolveSymbolError(23)[Could not find test.]
+ResolveSymbolError(23)[Could not find i.]
+ResolveSymbolError(23)[Could not find j.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test41.crx differs from expected output. ==> expected: <a;
+b;
+foo() {
+  return false;
+}
+main() {
+  a = 0;
+  b[0] = 1;
+  c;
+  if (true) {
+    c = ((1 > (b[0] - a)) || (foo() || true));
+  } else {
+  }
+}> but was: <ResolveSymbolError(13)[Could not find a.]
+ResolveSymbolError(14)[Could not find b.]
+ResolveSymbolError(17)[Could not find c.]
+ResolveSymbolError(17)[Could not find b.]
+ResolveSymbolError(17)[Could not find a.]
+ResolveSymbolError(17)[Could not find foo.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test42.crx differs from expected output. ==> expected: <a;
+test() {
+  a[1] = 0;
+  return 2;
+}
+main() {
+  a[0] = 1;
+  a[1] = 2;
+  a[2] = 3;
+  a[a[1]] = (a[1] + test());
+  printInt(a[0]);
+  println();
+  printInt(a[1]);
+  println();
+  printInt(a[2]);
+  println();
+}> but was: <ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(11)[Could not find a.]
+ResolveSymbolError(12)[Could not find a.]
+ResolveSymbolError(13)[Could not find a.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(14)[Could not find test.]
+ResolveSymbolError(15)[Could not find printInt.]
+ResolveSymbolError(15)[Could not find a.]
+ResolveSymbolError(16)[Could not find println.]
+ResolveSymbolError(17)[Could not find printInt.]
+ResolveSymbolError(17)[Could not find a.]
+ResolveSymbolError(18)[Could not find println.]
+ResolveSymbolError(19)[Could not find printInt.]
+ResolveSymbolError(19)[Could not find a.]
+ResolveSymbolError(20)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test43.crx differs from expected output. ==> expected: <validReturn1(a) {
+  if (true) {
+    if (false) {
+      a = 3;
+    } else {
+      for ; ;  {
+        return a;
+      }
+    }
+    return 4;
+  } else {
+    return a;
+  }
+}
+main() {
+  printInt(3);
+  printInt(validReturn1(6));
+}> but was: <ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(9)[Could not find a.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(19)[Could not find printInt.]
+ResolveSymbolError(20)[Could not find printInt.]
+ResolveSymbolError(20)[Could not find validReturn1.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test44.crx differs from expected output. ==> expected: <main() {
+  a;
+  b;
+  for a = 0; (a < 3); a = (a + 1) {
+    if (true) {
+      if (true) {
+        for b = 0; (b < 3); b = (b + 1) {
+          printInt(5);
+        }
+      } else {
+        printInt(5);
+      }
+    } else {
+    }
+    printInt(5);
+  }
+  printInt(5);
+}> but was: <ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(9)[Could not find b.]
+ResolveSymbolError(9)[Could not find b.]
+ResolveSymbolError(9)[Could not find b.]
+ResolveSymbolError(9)[Could not find b.]
+ResolveSymbolError(10)[Could not find printInt.]
+ResolveSymbolError(13)[Could not find printInt.]
+ResolveSymbolError(16)[Could not find printInt.]
+ResolveSymbolError(18)[Could not find printInt.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test45.crx differs from expected output. ==> expected: <paramtest(a, b, c, d, e, f, g, h, i) {
+  printInt(a);
+  println();
+  printInt(b);
+  println();
+  printInt(c);
+  println();
+  printInt(d);
+  println();
+  printInt(e);
+  println();
+  printInt(f);
+  println();
+  printInt(g);
+  println();
+  printInt(h);
+  println();
+  printInt(i);
+  println();
+}
+main() {
+  paramtest(1, 2, 3, 4, 5, 6, 7, 8, 9);
+}> but was: <ResolveSymbolError(4)[Could not find printInt.]
+ResolveSymbolError(4)[Could not find a.]
+ResolveSymbolError(5)[Could not find println.]
+ResolveSymbolError(6)[Could not find printInt.]
+ResolveSymbolError(6)[Could not find b.]
+ResolveSymbolError(7)[Could not find println.]
+ResolveSymbolError(8)[Could not find printInt.]
+ResolveSymbolError(8)[Could not find c.]
+ResolveSymbolError(9)[Could not find println.]
+ResolveSymbolError(10)[Could not find printInt.]
+ResolveSymbolError(10)[Could not find d.]
+ResolveSymbolError(11)[Could not find println.]
+ResolveSymbolError(12)[Could not find printInt.]
+ResolveSymbolError(12)[Could not find e.]
+ResolveSymbolError(13)[Could not find println.]
+ResolveSymbolError(14)[Could not find printInt.]
+ResolveSymbolError(14)[Could not find f.]
+ResolveSymbolError(15)[Could not find println.]
+ResolveSymbolError(16)[Could not find printInt.]
+ResolveSymbolError(16)[Could not find g.]
+ResolveSymbolError(17)[Could not find println.]
+ResolveSymbolError(18)[Could not find printInt.]
+ResolveSymbolError(18)[Could not find h.]
+ResolveSymbolError(19)[Could not find println.]
+ResolveSymbolError(20)[Could not find printInt.]
+ResolveSymbolError(20)[Could not find i.]
+ResolveSymbolError(21)[Could not find println.]
+ResolveSymbolError(25)[Could not find paramtest.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test46.crx differs from expected output. ==> expected: <x;
+main() {
+  canary_begin;
+  canary_end;
+  outer;
+  inner;
+  canary_begin = 0;
+  canary_end = 0;
+  for outer = 4; (outer >= 0); outer = (outer - 1) {
+    for inner = 2; (inner >= 0); inner = (inner - 1) {
+      x[outer] = (((inner * 1000) + (outer * 100)) + 99);
+    }
+  }
+  for outer = 0; (outer < 5); outer = (outer + 1) {
+    for inner = 0; (inner < 3); inner = (inner + 1) {
+      printInt(x[outer]);
+    }
+    println();
+  }
+  printInt(canary_begin);
+  printInt(canary_end);
+}> but was: <ResolveSymbolError(10)[Could not find canary_begin.]
+ResolveSymbolError(11)[Could not find canary_end.]
+ResolveSymbolError(13)[Could not find outer.]
+ResolveSymbolError(13)[Could not find outer.]
+ResolveSymbolError(13)[Could not find outer.]
+ResolveSymbolError(13)[Could not find outer.]
+ResolveSymbolError(14)[Could not find inner.]
+ResolveSymbolError(14)[Could not find inner.]
+ResolveSymbolError(14)[Could not find inner.]
+ResolveSymbolError(14)[Could not find inner.]
+ResolveSymbolError(15)[Could not find x.]
+ResolveSymbolError(15)[Could not find outer.]
+ResolveSymbolError(15)[Could not find inner.]
+ResolveSymbolError(15)[Could not find outer.]
+ResolveSymbolError(19)[Could not find outer.]
+ResolveSymbolError(19)[Could not find outer.]
+ResolveSymbolError(19)[Could not find outer.]
+ResolveSymbolError(19)[Could not find outer.]
+ResolveSymbolError(20)[Could not find inner.]
+ResolveSymbolError(20)[Could not find inner.]
+ResolveSymbolError(20)[Could not find inner.]
+ResolveSymbolError(20)[Could not find inner.]
+ResolveSymbolError(21)[Could not find printInt.]
+ResolveSymbolError(21)[Could not find x.]
+ResolveSymbolError(21)[Could not find outer.]
+ResolveSymbolError(23)[Could not find println.]
+ResolveSymbolError(25)[Could not find printInt.]
+ResolveSymbolError(25)[Could not find canary_begin.]
+ResolveSymbolError(26)[Could not find printInt.]
+ResolveSymbolError(26)[Could not find canary_end.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test47.crx differs from expected output. ==> expected: <a;
+main() {
+  a = 1;
+  if (true) {
+    a;
+    a = 2;
+    if (true) {
+      a = (a * 10);
+      a;
+      a = 3;
+      if (true) {
+        a;
+        a = true;
+        printBool(a);
+        println();
+      } else {
+      }
+      printInt(a);
+      println();
+    } else {
+    }
+    printInt(a);
+    println();
+  } else {
+  }
+  printInt(a);
+  println();
+}> but was: <ResolveSymbolError(6)[Could not find a.]
+ResolveSymbolError(9)[Could not find a.]
+ResolveSymbolError(11)[Could not find a.]
+ResolveSymbolError(11)[Could not find a.]
+ResolveSymbolError(13)[Could not find a.]
+ResolveSymbolError(16)[Could not find a.]
+ResolveSymbolError(17)[Could not find printBool.]
+ResolveSymbolError(17)[Could not find a.]
+ResolveSymbolError(18)[Could not find println.]
+ResolveSymbolError(20)[Could not find printInt.]
+ResolveSymbolError(20)[Could not find a.]
+ResolveSymbolError(21)[Could not find println.]
+ResolveSymbolError(23)[Could not find printInt.]
+ResolveSymbolError(23)[Could not find a.]
+ResolveSymbolError(24)[Could not find println.]
+ResolveSymbolError(26)[Could not find printInt.]
+ResolveSymbolError(26)[Could not find a.]
+ResolveSymbolError(27)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.001">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test48.crx differs from expected output. ==> expected: <main() {
+  i;
+  a;
+  b;
+  a = 0;
+  b = 1;
+  for i = 0; (i < 10); i = (i + 1) {
+    printInt(b);
+    println();
+    c;
+    c = (a + b);
+    a = b;
+    b = c;
+  }
+}> but was: <ResolveSymbolError(7)[Could not find a.]
+ResolveSymbolError(8)[Could not find b.]
+ResolveSymbolError(9)[Could not find i.]
+ResolveSymbolError(9)[Could not find i.]
+ResolveSymbolError(9)[Could not find i.]
+ResolveSymbolError(9)[Could not find i.]
+ResolveSymbolError(10)[Could not find printInt.]
+ResolveSymbolError(10)[Could not find b.]
+ResolveSymbolError(11)[Could not find println.]
+ResolveSymbolError(13)[Could not find c.]
+ResolveSymbolError(13)[Could not find a.]
+ResolveSymbolError(13)[Could not find b.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(14)[Could not find b.]
+ResolveSymbolError(15)[Could not find b.]
+ResolveSymbolError(15)[Could not find c.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test49.crx differs from expected output. ==> expected: <a;
+bubblesort() {
+  swapped;
+  for swapped = true; swapped;  {
+    swapped = false;
+    i;
+    for i = 0; (i < 13); i = (i + 1) {
+      if ((a[i] > a[(i + 1)])) {
+        tmp;
+        tmp = a[i];
+        a[i] = a[(i + 1)];
+        a[(i + 1)] = tmp;
+        swapped = true;
+      } else {
+      }
+    }
+  }
+}
+main() {
+  i;
+  for i = 0; (i < 14); i = (i + 1) {
+    a[i] = (14 - i);
+  }
+  bubblesort();
+  for i = 0; (i < 14); i = (i + 1) {
+    printInt(a[i]);
+    println();
+  }
+}> but was: <ResolveSymbolError(6)[Could not find swapped.]
+ResolveSymbolError(6)[Could not find swapped.]
+ResolveSymbolError(7)[Could not find swapped.]
+ResolveSymbolError(9)[Could not find i.]
+ResolveSymbolError(9)[Could not find i.]
+ResolveSymbolError(9)[Could not find i.]
+ResolveSymbolError(9)[Could not find i.]
+ResolveSymbolError(10)[Could not find a.]
+ResolveSymbolError(10)[Could not find i.]
+ResolveSymbolError(10)[Could not find a.]
+ResolveSymbolError(10)[Could not find i.]
+ResolveSymbolError(12)[Could not find tmp.]
+ResolveSymbolError(12)[Could not find a.]
+ResolveSymbolError(12)[Could not find i.]
+ResolveSymbolError(13)[Could not find a.]
+ResolveSymbolError(13)[Could not find i.]
+ResolveSymbolError(13)[Could not find a.]
+ResolveSymbolError(13)[Could not find i.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(14)[Could not find i.]
+ResolveSymbolError(14)[Could not find tmp.]
+ResolveSymbolError(15)[Could not find swapped.]
+ResolveSymbolError(23)[Could not find i.]
+ResolveSymbolError(23)[Could not find i.]
+ResolveSymbolError(23)[Could not find i.]
+ResolveSymbolError(23)[Could not find i.]
+ResolveSymbolError(24)[Could not find a.]
+ResolveSymbolError(24)[Could not find i.]
+ResolveSymbolError(24)[Could not find i.]
+ResolveSymbolError(27)[Could not find bubblesort.]
+ResolveSymbolError(29)[Could not find i.]
+ResolveSymbolError(29)[Could not find i.]
+ResolveSymbolError(29)[Could not find i.]
+ResolveSymbolError(29)[Could not find i.]
+ResolveSymbolError(30)[Could not find printInt.]
+ResolveSymbolError(30)[Could not find a.]
+ResolveSymbolError(30)[Could not find i.]
+ResolveSymbolError(31)[Could not find println.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+  <testcase name="ast" classname="crux.CompilerStageTests" time="0.002">
+    <failure type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+AST for program crux/stages/ast/test50.crx differs from expected output. ==> expected: <garble(in, in2) {
+  tmp;
+  tmp = 0;
+  count;
+  count = 0;
+  for ; ;  {
+    if (((in == 0) && (in2 == 0))) {
+      break;
+    } else {
+    }
+    a;
+    b;
+    a = (in - ((in / 2) * 2));
+    b = (in2 - ((in2 / 2) * 2));
+    if (((a == 1) && (b == 0))) {
+      tmp = ((tmp * 2) + 1);
+    } else {
+      if (((a == 0) && (b == 1))) {
+        tmp = ((tmp * 2) + 1);
+      } else {
+        tmp = (tmp * 2);
+      }
+    }
+    in = (in / 2);
+    in2 = (in2 / 2);
+    count = (count + 1);
+  }
+  out;
+  out = 0;
+  for ; (count != 0); count = (count - 1) {
+    out = ((out * 2) + (tmp - ((tmp / 2) * 2)));
+    tmp = (tmp / 2);
+  }
+  return out;
+}
+main() {
+  i;
+  for i = 0; (i < 40); i = (i + 1) {
+    tmp;
+    tmp = readChar();
+    printChar(garble(tmp, (7 + i)));
+  }
+}> but was: <ResolveSymbolError(5)[Could not find tmp.]
+ResolveSymbolError(7)[Could not find count.]
+ResolveSymbolError(9)[Could not find in.]
+ResolveSymbolError(9)[Could not find in2.]
+ResolveSymbolError(14)[Could not find a.]
+ResolveSymbolError(14)[Could not find in.]
+ResolveSymbolError(14)[Could not find in.]
+ResolveSymbolError(15)[Could not find b.]
+ResolveSymbolError(15)[Could not find in2.]
+ResolveSymbolError(15)[Could not find in2.]
+ResolveSymbolError(16)[Could not find a.]
+ResolveSymbolError(16)[Could not find b.]
+ResolveSymbolError(17)[Could not find tmp.]
+ResolveSymbolError(17)[Could not find tmp.]
+ResolveSymbolError(19)[Could not find a.]
+ResolveSymbolError(19)[Could not find b.]
+ResolveSymbolError(20)[Could not find tmp.]
+ResolveSymbolError(20)[Could not find tmp.]
+ResolveSymbolError(22)[Could not find tmp.]
+ResolveSymbolError(22)[Could not find tmp.]
+ResolveSymbolError(25)[Could not find in.]
+ResolveSymbolError(25)[Could not find in.]
+ResolveSymbolError(26)[Could not find in2.]
+ResolveSymbolError(26)[Could not find in2.]
+ResolveSymbolError(27)[Could not find count.]
+ResolveSymbolError(27)[Could not find count.]
+ResolveSymbolError(30)[Could not find out.]
+ResolveSymbolError(31)[Could not find count.]
+ResolveSymbolError(31)[Could not find count.]
+ResolveSymbolError(31)[Could not find count.]
+ResolveSymbolError(32)[Could not find out.]
+ResolveSymbolError(32)[Could not find out.]
+ResolveSymbolError(32)[Could not find tmp.]
+ResolveSymbolError(32)[Could not find tmp.]
+ResolveSymbolError(33)[Could not find tmp.]
+ResolveSymbolError(33)[Could not find tmp.]
+ResolveSymbolError(35)[Could not find out.]
+ResolveSymbolError(40)[Could not find i.]
+ResolveSymbolError(40)[Could not find i.]
+ResolveSymbolError(40)[Could not find i.]
+ResolveSymbolError(40)[Could not find i.]
+ResolveSymbolError(42)[Could not find tmp.]
+ResolveSymbolError(42)[Could not find readChar.]
+ResolveSymbolError(43)[Could not find printChar.]
+ResolveSymbolError(43)[Could not find garble.]
+ResolveSymbolError(43)[Could not find tmp.]
+ResolveSymbolError(43)[Could not find i.]>
+	at crux.CompilerStageTests.lambda$ast$1(CompilerStageTests.java:131)
+]]></failure>
+  </testcase>
+</testsuite>

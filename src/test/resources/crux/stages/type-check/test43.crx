@@ -1,0 +1,21 @@
+// test functions with value must have return
+
+def validReturn1(a: int) -> int {
+  if (true) {
+    if (false) {
+      a = 3;
+    } else {
+      for ;; {
+        return a;
+      }
+    }
+    return 4;
+  } else {
+    return a;
+  }
+}
+
+def main() {
+  printInt(3);
+  printInt(validReturn1(6));
+}

@@ -1,0 +1,8 @@
+// test presence of built-in functions
+
+def main() {
+  printInt(7);
+  printBool(true);
+  println();
+  readInt();
+}

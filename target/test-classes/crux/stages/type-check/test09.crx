@@ -1,0 +1,9 @@
+// test parameter passing
+
+def rec(a: int) {
+  printInt(a);
+}
+
+def main() {
+  rec(41);
+}

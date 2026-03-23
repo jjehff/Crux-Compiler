@@ -1,0 +1,13 @@
+// test recusion
+
+def rec(a: int ) {
+  if (a > 0) {
+    rec(a-1);
+  }
+  printInt(a);
+  println();
+}
+
+def main() {
+  rec(5);
+}

@@ -1,0 +1,11 @@
+Crux Program has no type errors.
+
+a: int;
+b: bool;
+c: array[1,int];
+main() {
+  /*int*/ a = /*int*/ 0;
+  /*bool*/ b = /*bool*/ false;
+  /*int*/ (/*array[1,int]*/ c)[/*int*/ 0] = /*int*/ 0;
+}
+

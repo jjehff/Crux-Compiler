@@ -1,0 +1,7 @@
+
+// test printBool
+
+def main() {
+  printBool(true);
+  printBool(false);
+}

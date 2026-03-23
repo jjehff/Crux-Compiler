@@ -1,0 +1,31 @@
+Crux Program has no type errors.
+
+a: int;
+main() {
+  /*int*/ a = /*int*/ 1;
+  if (/*bool*/ true) {
+    a: int;
+    /*int*/ a = /*int*/ 2;
+    if (/*bool*/ true) {
+      /*int*/ a = /*int*/ (/*int*/ a * /*int*/ 10);
+      a: int;
+      /*int*/ a = /*int*/ 3;
+      if (/*bool*/ true) {
+        a: bool;
+        /*bool*/ a = /*bool*/ true;
+        printBool(/*bool*/ a);
+        println();
+      } else {
+      }
+      printInt(/*int*/ a);
+      println();
+    } else {
+    }
+    printInt(/*int*/ a);
+    println();
+  } else {
+  }
+  printInt(/*int*/ a);
+  println();
+}
+

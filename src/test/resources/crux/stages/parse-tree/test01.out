@@ -1,0 +1,7 @@
+program
+  declList
+    decl
+      funcDef
+        paramList
+        stmtBlock
+          stmtList
